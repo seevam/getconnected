@@ -286,6 +286,24 @@ export default function PodcastPage() {
         </div>
       </div>
 
+      {/* Spotify show: new episodes appear here automatically */}
+      {process.env.NEXT_PUBLIC_SPOTIFY_SHOW_ID && (
+        <section className="max-w-3xl mx-auto px-4 sm:px-6 pb-12">
+          <h2 className="text-sm font-semibold text-zinc-300 uppercase tracking-widest mb-5 flex items-center gap-2">
+            <Mic2 size={13} strokeWidth={2} />
+            Connected Voices on Spotify
+          </h2>
+          <iframe
+            src={`https://open.spotify.com/embed/show/${process.env.NEXT_PUBLIC_SPOTIFY_SHOW_ID}?utm_source=generator`}
+            width="100%"
+            height="352"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            style={{ borderRadius: "12px", border: "none" }}
+          />
+        </section>
+      )}
+
       {/* Spotify Episodes */}
       {spotifyEpisodes.length > 0 && (
         <section className="max-w-3xl mx-auto px-4 sm:px-6 pb-12">

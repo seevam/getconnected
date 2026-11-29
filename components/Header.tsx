@@ -8,6 +8,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/blog", label: "Stories" },
   { href: "/podcast", label: "Voices" },
+  { href: "/letters", label: "Connected Letters" },
 ]
 
 export default function Header() {
